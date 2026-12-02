@@ -1,0 +1,27 @@
+{
+  "name": "openhands-account-management",
+  "owner": {
+    "name": "aiengineer742-ux"
+  },
+  "description": "OpenHands account, agent, sandbox, and change-application playbook.",
+  "plugins": [],
+  "skills": [
+    {
+      "name": "openhands-account-management",
+      "source": "./skills/openhands-account-management",
+      "description": "Operate and modify OpenHands accounts, agents, sandboxes, terminals, MCP servers, hooks, plugins, browser/publish, and sandbox lifetimes. Use when changing agent behavior or configuration, applying code changes when no apply_patch tool exists, managing sandboxes or account resources, or debugging why a change did not take effect.",
+      "version": "1.0.0",
+      "category": "operations",
+      "keywords": [
+        "openhands",
+        "agent profile",
+        "persona",
+        "sandbox",
+        "mcp",
+        "hooks",
+        "plugins",
+        "sandbox lifetime"
+      ]
+    }
+  ]
+}

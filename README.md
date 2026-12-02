@@ -12,29 +12,36 @@ It also covers how to apply strong code patches when the runtime has no `apply_p
 ## Structure
 
 ```text
-SKILL.md
-references/
-  architecture.md
-  change-surfaces.md
-  strong-patches.md
-  sandbox-and-lifetime.md
-  account-operations.md
+.plugin/marketplace.json
+skills/openhands-account-management/
+  SKILL.md
+  references/
+    architecture.md
+    change-surfaces.md
+    strong-patches.md
+    sandbox-and-lifetime.md
+    account-operations.md
 ```
 
 ## Install
+
+Marketplace discovery:
+
+```text
+github:aiengineer742-ux/openhands-account-management
+```
+
+Direct skill path:
+
+```text
+github:aiengineer742-ux/openhands-account-management/skills/openhands-account-management
+```
 
 Workspace-local:
 
 ```bash
 mkdir -p .agents/skills
-cp -R openhands-account-management .agents/skills/
-```
-
-Agent Server install:
-
-```text
-POST /api/skills/install
-{"source": "github:OWNER/REPO", "ref": "main"}
+cp -R skills/openhands-account-management .agents/skills/
 ```
 
 ## Notes
